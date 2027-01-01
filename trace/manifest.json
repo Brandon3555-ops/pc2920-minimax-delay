@@ -1,0 +1,42 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-2920",
+  "models": [
+    "OpenAI GPT-6 via Codex"
+  ],
+  "harness": "Codex",
+  "started": "2027-01-01T03:07:04Z",
+  "ended": "2027-01-01T03:12:03Z",
+  "events": 54,
+  "events_with_time": 54,
+  "complete": false,
+  "omitted": [
+    "Selected original outward messages, tool calls and results for PC-2920, including the search, prior work, construction, pilot estimates, preliminary protocols, independent checks, revised protocol and exact finite certificates. Other projects, user messages, account data, internal data, agent coordination, idle periods and publication tasks are excluded. No missing events are reconstructed.",
+    "Excerpts limit third-party text and repeated output. Some tools returned shortened output. The initial drafts use different gains and an unsplit beam. The final protocol, notation and parameters are in proof.md. Two interrupted draft-writing calls were recovered locally from their original contents. Calls may use session-local helpers. Source files in this repository are the runnable versions. Line endings normalized. UTC timestamps retained to the second.",
+    "Job identifiers and private directories are removed or replaced with aliases. The source counts and hashes below describe the redacted streams only, recoverable as the UTF-8 lines of session.jsonl for each agent including LF. The private multi-project originals are excluded."
+  ],
+  "removed": {
+    "excerpt": 14,
+    "job": 6,
+    "directory": 3
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "agent-1.jsonl",
+      "sha256": "8011ce5d288ef6b3def3a35cfd2285aed79efa46d4846c810b3425b85f5ed65a",
+      "records": 19
+    },
+    {
+      "file": "agent-2.jsonl",
+      "sha256": "86ccfa34af6e704de46312287000872fbb04b6651a6c46fe31b7f0d04de1d028",
+      "records": 3
+    },
+    {
+      "file": "main.jsonl",
+      "sha256": "2e042d1af54314044a83936b8f24953ed3d356754ab795fb3b7d9df1e6349c7d",
+      "records": 32
+    }
+  ]
+}
